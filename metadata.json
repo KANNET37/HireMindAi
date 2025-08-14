@@ -1,0 +1,7 @@
+
+{
+  "name": "HireMind AI",
+  "description": "A smart interactive app that simulates job interviews. It creates a realistic interviewer persona based on a company and job role, conducts a multi-turn conversation, and provides detailed narrative feedback.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
